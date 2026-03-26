@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Галерея котика</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+  </div>
+
+  <div class="decorations" aria-hidden="true">
+    <span class="flower"></span>
+    <span class="flower"></span>
+    <span class="flower"></span>
+    <span class="heart"></span>
+    <span class="heart"></span>
+  </div>
+
+  <div class="overlay show" id="intro">
+    <div class="overlay-card">
+      солнышко воть я не знал что делать иза этого сделал для тебя это &lt;3
+    </div>
+  </div>
+
+  <main class="gallery-page hidden" id="gallery">
+    <div class="gallery-title">все они это ты в одном &lt;3</div>
+    <div class="gallery-grid">
+      <img class="frame" src="https://i.pinimg.com/736x/e4/18/02/e41802f0a09e45e3b7057318e8afc91f.jpg" alt="котик 1" />
+      <img class="frame" src="https://i.pinimg.com/originals/0d/ec/5f/0dec5f1c225385064f51ea9940ff75c0.jpg" alt="котик 2" />
+      <img class="frame" src="https://i.pinimg.com/originals/7f/7c/85/7f7c859d219ebd31150fe493fcae2bf4.jpg" alt="котик 3" />
+
+      <img class="frame" src="https://i.pinimg.com/736x/90/5f/b9/905fb99eef0b84006bab98f379739a51.jpg" alt="котик 4" />
+      <div class="heart-box" aria-hidden="true">
+        <svg class="heart-icon" viewBox="0 0 32 29" aria-hidden="true">
+          <path d="M23.6 0c-3 0-5.2 1.7-7.6 4.3C13.6 1.7 11.4 0 8.4 0 3.7 0 0 3.9 0 8.6c0 9 15.9 20.4 15.9 20.4S32 17.6 32 8.6C32 3.9 28.3 0 23.6 0Z"/>
+        </svg>
+      </div>
+      <img class="frame" src="https://i.pinimg.com/736x/6e/22/76/6e2276c3094f7b746370a31cd8dac6c6.jpg" alt="котик 5" />
+
+      <img class="frame" src="https://i.pinimg.com/736x/a4/2e/a8/a42ea879718cf32a110eab8874595531.jpg" alt="котик 6" />
+      <img class="frame" src="https://i.pinimg.com/736x/12/73/ba/1273ba58caf7646817863800cee3261d.jpg" alt="котик 7" />
+      <img class="frame" src="https://i.pinimg.com/736x/30/3e/14/303e1420614f885a946c1ea86f5128c0.jpg" alt="котик 8" />
+    </div>
+  </main>
+
+  <section class="final" id="final">
+    <div class="final-text">а это мы</div>
+    <img class="final-img" src="https://i.pinimg.com/736x/b9/17/9b/b9179bd84838d41d69a8b155ef9f04f9.jpg" alt="это мы" />
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
